@@ -1,0 +1,38 @@
+{
+  "action": "ACT-ADV-DISPATCH",
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-CARDS-3"
+  ],
+  "basis_proof_ids": [
+    "PROOF-YI-ADV-LATE"
+  ],
+  "course_id": "KC-2026-202",
+  "digest": "f5e269237f1ab3190f3883acc954666dc2985bc7e8e5ff5aa5e58fafe4d0e2d8",
+  "eligibility_basis": [
+    {
+      "kind": "direct_named_proof",
+      "proof_id": "PROOF-YI-ADV-LATE",
+      "sandbox_aid": "AID-SBX-N2",
+      "source_practice_id": "PRAC-YI-NEW-1"
+    }
+  ],
+  "late_proof_handled": true,
+  "note": "乙首段之后接周衡，在后段完成进阶正式实做",
+  "performed_at": "2026-12-08T11:25:00+08:00",
+  "record_id": "HO-202-S-YI-DISPATCH-05",
+  "record_type": "NAMED_HANDS_ON",
+  "registered_at": "2026-12-05T20:23:08.501796+00:00",
+  "responsible_delegation_id": "DELEG-202-ZHOU-S2",
+  "responsible_mentor_id": "M-ZHOU",
+  "sandbox_aid": "AID-SBX-N2",
+  "segment_id": "SEG-2",
+  "source_practice_ids": [
+    "PRAC-YI-NEW-1"
+  ],
+  "status": "REGISTERED",
+  "student_id": "S-YI",
+  "student_name": "乙",
+  "verifying_mentor_id": "M-ZHOU",
+  "watch_verification_id": "WV-202-1-01"
+}

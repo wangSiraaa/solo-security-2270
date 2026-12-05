@@ -1,0 +1,16 @@
+{
+  "aid_id": "AID-SBX-07",
+  "assignment_id": "ASG-SBX-07",
+  "domain": "legacy",
+  "holder_id": "S-JIA",
+  "idempotency_key": "legacy-requisition-PRAC-0712",
+  "issued_at": "2026-11-21T10:02:00+08:00",
+  "item_label": "沙盘 S7（同一件，第二次练习再次领用）",
+  "kind": "SIMULATED_REQUISITION",
+  "note": "旧签条：同一作业、同一件沙盘的第二次完成的模拟领用",
+  "practice_id": "PRAC-0712",
+  "signed_by": "M-LIN",
+  "signer_role": "领物签认（仅证明模拟领用完成）",
+  "slip_id": "SLIP-SBX07-JIA-2",
+  "status": "REQUISITION_COMPLETED"
+}

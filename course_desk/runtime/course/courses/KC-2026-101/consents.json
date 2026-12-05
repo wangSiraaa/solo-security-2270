@@ -1,0 +1,27 @@
+{
+  "consents": {
+    "S-BING": {
+      "consent_id": "CONSENT-101-BING",
+      "granted_actions": [],
+      "guardian": "丙家长",
+      "note": "家长仅同意旁听，未同意任何教具操作"
+    },
+    "S-JIA": {
+      "consent_id": "CONSENT-101-JIA",
+      "granted_actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "guardian": "甲家长"
+    },
+    "S-WU": {
+      "consent_id": "CONSENT-101-WU",
+      "granted_actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "guardian": "戊家长"
+    }
+  },
+  "course_id": "KC-2026-101"
+}

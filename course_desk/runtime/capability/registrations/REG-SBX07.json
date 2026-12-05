@@ -1,0 +1,17 @@
+{
+  "anchor_slip_id": "SLIP-SBX07-JIA-1",
+  "audit_answer": "两次练习确实都领过同一件沙盘 SBX-07（两张完成的模拟领用旧签条均真实）；但带教登记不能按‘哪一次’笼统认整条经历，必须逐动作认源：基础布设认 PRAC-0711/PRAC-0712（复检均成功）；进阶调度只认 PRAC-0712（RC-0712-ADV 成功且林岚签认范围覆盖），PRAC-0711 的进阶复检仍待证，不得登记为已达成。",
+  "created_at": "2026-12-05T20:23:08.331514+00:00",
+  "created_proofs": [
+    "PROOF-JIA-BASIC-SETUP-PRAC-0711",
+    "PROOF-JIA-BASIC-SETUP-PRAC-0712",
+    "PROOF-JIA-ADV-DISPATCH-PRAC-0712"
+  ],
+  "holder_id": "S-JIA",
+  "pending_claims": [
+    "PENDING-JIA-ADV-DISPATCH-PRAC-0711"
+  ],
+  "registration_id": "REG-SBX07",
+  "rule": "正式领物与导师到场不计动作达成；逐动作以成功复检+签认范围为准",
+  "title": "沙盘 SBX-07 两次练习带教登记（按动作认源）"
+}

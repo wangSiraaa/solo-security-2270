@@ -1,0 +1,117 @@
+{
+  "boundary_rules": [
+    "transfer",
+    "renewal",
+    "started",
+    "late_proof",
+    "handover_overlap",
+    "observer"
+  ],
+  "course_id": "KC-2026-101",
+  "course_title": "沙盘实课·甲班（旧证转用与进阶再核）",
+  "date": "2026-12-07",
+  "digest": "6a5786525fd2bb6f449b5123303d868358cd76c8d02506921d3a41a4fb478a97",
+  "gates_passed": [
+    "parent_consent",
+    "attendance_roster",
+    "stage_ready_aids",
+    "current_delegation",
+    "mentor_signer_scope"
+  ],
+  "issued_at": "2026-12-07T08:58:00+08:00",
+  "permit_id": "PERMIT-KC-2026-101",
+  "plan_actions": [
+    "ACT-BASIC-SETUP",
+    "ACT-ADV-DISPATCH"
+  ],
+  "segment_responsibility": {
+    "SEG-1": {
+      "actions": {
+        "ACT-BASIC-SETUP": {
+          "delegation_id": "DELEG-101-CHEN-S1",
+          "mentor_id": "M-CHEN"
+        }
+      },
+      "label": "首段·基础看教"
+    },
+    "SEG-2": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "delegation_id": "DELEG-101-ZHOU-S2",
+          "mentor_id": "M-ZHOU"
+        }
+      },
+      "label": "后段·进阶实做"
+    }
+  },
+  "staged_aids": [
+    "AID-SBX-N2",
+    "AID-METER-1",
+    "AID-CARDS-3"
+  ],
+  "status": "ISSUED",
+  "student_clearance": {
+    "S-BING": {
+      "actions": {},
+      "role": "OBSERVER"
+    },
+    "S-JIA": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "basis": [],
+          "cleared": false,
+          "reasons": [
+            "相关练习完成证据已撤：PROOF-JIA-ADV-DISPATCH-PRAC-0712（撤证按边界向前生效，需在新版上再核）",
+            "动作 ACT-ADV-DISPATCH 属进阶操作，旧式试用合格证不可转用新版沙盘，必须在新版器材上复检/再核"
+          ],
+          "snapshot_at": "2026-12-07T08:58:00+08:00"
+        },
+        "ACT-BASIC-SETUP": {
+          "basis": [
+            {
+              "kind": "transfer_renewal",
+              "qualification_id": "QUAL-JIA-BASIC-N2",
+              "source": "old-trial proof + 逐动作转用确认 + 新版续签",
+              "transfer_id": "XFER-JIA-BASIC-N2"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-07T08:58:00+08:00"
+        }
+      },
+      "role": "PRACTITIONER"
+    },
+    "S-WU": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "basis": [
+            {
+              "kind": "direct_named_proof",
+              "proof_id": "PROOF-WU-ADV-NEW",
+              "sandbox_aid": "AID-SBX-N2",
+              "source_practice_id": "PRAC-WU-NEW-1"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-07T08:58:00+08:00"
+        },
+        "ACT-BASIC-SETUP": {
+          "basis": [
+            {
+              "kind": "direct_named_proof",
+              "proof_id": "PROOF-WU-NEW",
+              "sandbox_aid": "AID-SBX-N2",
+              "source_practice_id": "PRAC-WU-NEW-1"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-07T08:58:00+08:00"
+        }
+      },
+      "role": "PRACTITIONER"
+    }
+  }
+}

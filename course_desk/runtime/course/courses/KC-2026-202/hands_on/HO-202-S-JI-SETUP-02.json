@@ -1,0 +1,37 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "aids_used": [
+    "AID-SBX-N2"
+  ],
+  "basis_proof_ids": [
+    "PROOF-JI-BASIC-NEW"
+  ],
+  "course_id": "KC-2026-202",
+  "digest": "2d0762d30ce8b9adacc2345bdfa9f1a8fc5cf94684a6ffe5593472bc813a2c51",
+  "eligibility_basis": [
+    {
+      "kind": "direct_named_proof",
+      "proof_id": "PROOF-JI-BASIC-NEW",
+      "sandbox_aid": "AID-SBX-N2",
+      "source_practice_id": "PRAC-JI-NEW-1"
+    }
+  ],
+  "late_proof_handled": false,
+  "note": "",
+  "performed_at": "2026-12-08T09:50:00+08:00",
+  "record_id": "HO-202-S-JI-SETUP-02",
+  "record_type": "NAMED_HANDS_ON",
+  "registered_at": "2026-12-05T20:23:08.458480+00:00",
+  "responsible_delegation_id": "DELEG-202-LIN",
+  "responsible_mentor_id": "M-LIN",
+  "sandbox_aid": "AID-SBX-N2",
+  "segment_id": "SEG-1",
+  "source_practice_ids": [
+    "PRAC-JI-NEW-1"
+  ],
+  "status": "REGISTERED",
+  "student_id": "S-JI",
+  "student_name": "己",
+  "verifying_mentor_id": null,
+  "watch_verification_id": null
+}

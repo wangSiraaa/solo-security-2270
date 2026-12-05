@@ -1,0 +1,123 @@
+{
+  "boundary_rules": [
+    "transfer",
+    "renewal",
+    "started",
+    "late_proof",
+    "handover_overlap",
+    "observer"
+  ],
+  "course_id": "KC-2026-202",
+  "course_title": "沙盘实课·乙班（新版器材、临时退课与唯一看教段换人）",
+  "date": "2026-12-08",
+  "digest": "dbac54b75be7821190430a49b3f60884130fc6a9b16892e54f713ddb58522641",
+  "gates_passed": [
+    "parent_consent",
+    "attendance_roster",
+    "stage_ready_aids",
+    "current_delegation",
+    "mentor_signer_scope"
+  ],
+  "issued_at": "2026-12-08T08:58:00+08:00",
+  "permit_id": "PERMIT-KC-2026-202",
+  "plan_actions": [
+    "ACT-BASIC-SETUP",
+    "ACT-ADV-DISPATCH"
+  ],
+  "segment_responsibility": {
+    "SEG-1": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "delegation_id": "DELEG-202-LIN",
+          "mentor_id": "M-LIN"
+        },
+        "ACT-BASIC-SETUP": {
+          "delegation_id": "DELEG-202-LIN",
+          "mentor_id": "M-LIN"
+        }
+      },
+      "label": "首段·看教段（唯一验证+换人工时段）"
+    },
+    "SEG-2": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "delegation_id": "DELEG-202-ZHOU-S2",
+          "mentor_id": "M-ZHOU"
+        },
+        "ACT-BASIC-SETUP": {
+          "delegation_id": "DELEG-202-ZHOU-S2",
+          "mentor_id": "M-ZHOU"
+        }
+      },
+      "label": "后段·实做段"
+    }
+  },
+  "staged_aids": [
+    "AID-SBX-N2",
+    "AID-CARDS-3"
+  ],
+  "status": "ISSUED",
+  "student_clearance": {
+    "S-GENG": {
+      "actions": {},
+      "role": "OBSERVER"
+    },
+    "S-JI": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "basis": [
+            {
+              "kind": "direct_named_proof",
+              "proof_id": "PROOF-JI-NEW",
+              "sandbox_aid": "AID-SBX-N2",
+              "source_practice_id": "PRAC-JI-NEW-1"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-08T08:58:00+08:00"
+        },
+        "ACT-BASIC-SETUP": {
+          "basis": [
+            {
+              "kind": "direct_named_proof",
+              "proof_id": "PROOF-JI-BASIC-NEW",
+              "sandbox_aid": "AID-SBX-N2",
+              "source_practice_id": "PRAC-JI-NEW-1"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-08T08:58:00+08:00"
+        }
+      },
+      "role": "PRACTITIONER"
+    },
+    "S-YI": {
+      "actions": {
+        "ACT-ADV-DISPATCH": {
+          "basis": [],
+          "cleared": false,
+          "reasons": [
+            "动作 ACT-ADV-DISPATCH 属进阶操作，旧式试用合格证不可转用新版沙盘，必须在新版器材上复检/再核"
+          ],
+          "snapshot_at": "2026-12-08T08:58:00+08:00"
+        },
+        "ACT-BASIC-SETUP": {
+          "basis": [
+            {
+              "kind": "direct_named_proof",
+              "proof_id": "PROOF-YI-BASIC",
+              "sandbox_aid": "AID-SBX-N2",
+              "source_practice_id": "PRAC-YI-NEW-1"
+            }
+          ],
+          "cleared": true,
+          "reasons": [],
+          "snapshot_at": "2026-12-08T08:58:00+08:00"
+        }
+      },
+      "role": "PRACTITIONER"
+    }
+  }
+}

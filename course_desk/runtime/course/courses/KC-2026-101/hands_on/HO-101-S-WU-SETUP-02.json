@@ -1,0 +1,38 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-METER-1"
+  ],
+  "basis_proof_ids": [
+    "PROOF-WU-NEW"
+  ],
+  "course_id": "KC-2026-101",
+  "digest": "1257a03b053a102b599bec4421a074a9c304094614e1b52f411ec144dd5011e2",
+  "eligibility_basis": [
+    {
+      "kind": "direct_named_proof",
+      "proof_id": "PROOF-WU-NEW",
+      "sandbox_aid": "AID-SBX-N2",
+      "source_practice_id": "PRAC-WU-NEW-1"
+    }
+  ],
+  "late_proof_handled": false,
+  "note": "",
+  "performed_at": "2026-12-07T09:40:00+08:00",
+  "record_id": "HO-101-S-WU-SETUP-02",
+  "record_type": "NAMED_HANDS_ON",
+  "registered_at": "2026-12-05T20:23:08.406749+00:00",
+  "responsible_delegation_id": "DELEG-101-CHEN-S1",
+  "responsible_mentor_id": "M-CHEN",
+  "sandbox_aid": "AID-SBX-N2",
+  "segment_id": "SEG-1",
+  "source_practice_ids": [
+    "PRAC-WU-NEW-1"
+  ],
+  "status": "REGISTERED",
+  "student_id": "S-WU",
+  "student_name": "戊",
+  "verifying_mentor_id": null,
+  "watch_verification_id": null
+}

@@ -1,0 +1,13 @@
+{
+  "action": "ACT-ADV-DISPATCH",
+  "aid_id": "AID-SBX-07",
+  "assignment_id": "ASG-SBX-07",
+  "holder_id": "S-JIA",
+  "note": "第二次练习进阶复检成功，林岚在签认范围内签认",
+  "practice_id": "PRAC-0712",
+  "recheck_id": "RC-0712-ADV",
+  "result": "PASSED",
+  "seq": 4,
+  "signed_by": "M-LIN",
+  "ts": "2026-11-21T11:50:00+08:00"
+}

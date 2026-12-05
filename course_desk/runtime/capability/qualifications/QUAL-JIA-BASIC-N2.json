@@ -1,0 +1,12 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "aid_id": "AID-SBX-N2",
+  "holder_id": "S-JIA",
+  "issued_at": "2026-12-01T10:05:00+08:00",
+  "kind": "NEW_VERSION_QUALIFICATION_RENEWED_VIA_TRANSFER",
+  "qualification_id": "QUAL-JIA-BASIC-N2",
+  "status": "ACTIVE",
+  "valid_until": "2027-06-01T00:00:00+08:00",
+  "version": "new",
+  "via_transfer_id": "XFER-JIA-BASIC-N2"
+}

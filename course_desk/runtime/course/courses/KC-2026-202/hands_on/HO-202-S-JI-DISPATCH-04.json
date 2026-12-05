@@ -1,0 +1,38 @@
+{
+  "action": "ACT-ADV-DISPATCH",
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-CARDS-3"
+  ],
+  "basis_proof_ids": [
+    "PROOF-JI-NEW"
+  ],
+  "course_id": "KC-2026-202",
+  "digest": "ea45b5bcac0419dd98de2963c878f2b5833577943052d42a73b5c4cf03adfd7c",
+  "eligibility_basis": [
+    {
+      "kind": "direct_named_proof",
+      "proof_id": "PROOF-JI-NEW",
+      "sandbox_aid": "AID-SBX-N2",
+      "source_practice_id": "PRAC-JI-NEW-1"
+    }
+  ],
+  "late_proof_handled": false,
+  "note": "",
+  "performed_at": "2026-12-08T11:05:00+08:00",
+  "record_id": "HO-202-S-JI-DISPATCH-04",
+  "record_type": "NAMED_HANDS_ON",
+  "registered_at": "2026-12-05T20:23:08.495125+00:00",
+  "responsible_delegation_id": "DELEG-202-ZHOU-S2",
+  "responsible_mentor_id": "M-ZHOU",
+  "sandbox_aid": "AID-SBX-N2",
+  "segment_id": "SEG-2",
+  "source_practice_ids": [
+    "PRAC-JI-NEW-1"
+  ],
+  "status": "REGISTERED",
+  "student_id": "S-JI",
+  "student_name": "己",
+  "verifying_mentor_id": null,
+  "watch_verification_id": null
+}

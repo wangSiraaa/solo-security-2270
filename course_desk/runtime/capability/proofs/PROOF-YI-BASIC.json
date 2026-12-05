@@ -1,0 +1,63 @@
+{
+  "actions": [
+    {
+      "action": "ACT-BASIC-SETUP",
+      "recheck": {
+        "recheck_id": "RC-YI-BASIC-OK",
+        "result": "PASSED",
+        "ts": "2026-11-24T10:30:00+08:00"
+      },
+      "sandbox_aid": "AID-SBX-N2",
+      "status": "DONE"
+    }
+  ],
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-METER-1"
+  ],
+  "coverage_note": "乙用新版器材练过；原导师林岚签认",
+  "created_at": "2026-12-05T20:23:08.348705+00:00",
+  "holder_id": "S-YI",
+  "ingested_at": "2026-11-24T18:00:00+08:00",
+  "proof_digest": "7fd382578d1b733ba9403f3560e9062dc893976ca776051f6e6b76002fba3a72",
+  "proof_id": "PROOF-YI-BASIC",
+  "proof_type": "NAMED_OPERATION",
+  "registered_at": "2026-11-24T18:00:00+08:00",
+  "signoffs": [
+    {
+      "mentor_id": "M-LIN",
+      "role": "practice_action_signer",
+      "scope": [
+        {
+          "actions": [
+            "ACT-BASIC-SETUP",
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-SBX-N2"
+        },
+        {
+          "actions": [
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-CARDS-3"
+        },
+        {
+          "actions": [
+            "ACT-BASIC-SETUP"
+          ],
+          "aid_id": "AID-METER-1"
+        }
+      ],
+      "scope_note": "签认者范围以签认时资格台账快照为准",
+      "signed_at": "2026-11-24T10:30:00+08:00"
+    }
+  ],
+  "source": {
+    "archive": "practice-ledger",
+    "assignment_id": "ASG-NEW-02",
+    "kind": "practice",
+    "practice_id": "PRAC-YI-NEW-1",
+    "recheck_id": "RC-YI-BASIC-OK",
+    "slip_id": "SLIP-PRAC-YI-NEW-1"
+  }
+}

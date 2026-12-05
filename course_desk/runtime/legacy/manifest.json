@@ -1,0 +1,45 @@
+{
+  "created_for": "沙盘两次练习领用对照",
+  "entries": [
+    {
+      "path": "attendance/attendance.jsonl",
+      "role": "历史旧档（只读见证）",
+      "sha256": "639c59fa24795933db0da6d77c09f281bd3e29c16061fd2a4150b716b1c9d99d"
+    },
+    {
+      "path": "reinspect/ledger.jsonl",
+      "role": "历史旧档（只读见证）",
+      "sha256": "f4691e25b69fd2cc050f3e0b7e6ba2e9820d0d7e47f02e00f684a3dbdd812599"
+    },
+    {
+      "path": "reinspect/receipts/000001-recheck.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "4eecb91a2f65d7ab284e1d6213ee16972e6b15192f0417564966f324d155cf80"
+    },
+    {
+      "path": "reinspect/receipts/000002-recheck.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "37d526ac2b97b7e148dde32218e68326574a414607ffa84220cd970fa780a0db"
+    },
+    {
+      "path": "reinspect/receipts/000003-recheck.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "65e042a196f758843f8b94f64f6fd0b15a3b72b32a38f5688ca526356bf5e284"
+    },
+    {
+      "path": "reinspect/receipts/000004-recheck.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "510ad1693d58be41c5092ac2674c66643a216aa0cb426aacf1cef6f7a91aeb2a"
+    },
+    {
+      "path": "slips/SLIP-SBX07-JIA-1.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "0b3d8589d1a3fae64ae7968dd7d1b33e42589fa643dac17f25fceb1f29d8b36d"
+    },
+    {
+      "path": "slips/SLIP-SBX07-JIA-2.json",
+      "role": "历史旧档（只读见证）",
+      "sha256": "0462f4e911e388bfe29bb62575a848b6961cd0a234ad4e91aaf993b49fe6bd5a"
+    }
+  ]
+}

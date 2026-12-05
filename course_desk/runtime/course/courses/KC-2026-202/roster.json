@@ -1,0 +1,39 @@
+{
+  "course_id": "KC-2026-202",
+  "entries": [
+    {
+      "attended": true,
+      "booking_id": "BK-202-YI",
+      "booking_normal": true,
+      "check_in": "2026-12-08T08:51:00+08:00",
+      "hands_on_record_ids": [
+        "HO-202-S-YI-SETUP-01",
+        "HO-202-S-YI-DISPATCH-03",
+        "HO-202-S-YI-DISPATCH-05"
+      ],
+      "role_planned": "PRACTITIONER",
+      "student_id": "S-YI"
+    },
+    {
+      "attended": true,
+      "booking_id": "BK-202-JI",
+      "booking_normal": true,
+      "check_in": "2026-12-08T08:48:00+08:00",
+      "hands_on_record_ids": [
+        "HO-202-S-JI-SETUP-02",
+        "HO-202-S-JI-DISPATCH-04"
+      ],
+      "role_planned": "PRACTITIONER",
+      "student_id": "S-JI"
+    },
+    {
+      "attended": true,
+      "booking_id": "BK-202-GENG-OBS",
+      "booking_normal": true,
+      "check_in": "2026-12-08T08:56:00+08:00",
+      "hands_on_record_ids": [],
+      "role_planned": "OBSERVER",
+      "student_id": "S-GENG"
+    }
+  ]
+}

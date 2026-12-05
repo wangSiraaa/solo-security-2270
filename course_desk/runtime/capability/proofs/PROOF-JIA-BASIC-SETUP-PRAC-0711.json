@@ -1,0 +1,51 @@
+{
+  "actions": [
+    {
+      "action": "ACT-BASIC-SETUP",
+      "recheck": {
+        "recheck_id": "RC-0711-SETUP",
+        "result": "PASSED",
+        "ts": "2026-11-20T11:20:00+08:00"
+      },
+      "sandbox_aid": "AID-SBX-07",
+      "status": "DONE"
+    }
+  ],
+  "aids_used": [
+    "AID-SBX-07",
+    "AID-METER-1"
+  ],
+  "coverage_note": "由旧签条审计对照后登记的具名操作证明",
+  "created_at": "2026-12-05T20:23:08.323503+00:00",
+  "holder_id": "S-JIA",
+  "ingested_at": "2026-11-20T11:20:00+08:00",
+  "proof_digest": "ca58ab4fc1b5ba3e0ce06aa7f9d85b15451579bfdb715c7ed19c7432488443bb",
+  "proof_id": "PROOF-JIA-BASIC-SETUP-PRAC-0711",
+  "proof_type": "NAMED_OPERATION",
+  "registered_at": "2026-11-20T11:20:00+08:00",
+  "signoffs": [
+    {
+      "mentor_id": "M-LIN",
+      "role": "practice_recheck_signer",
+      "scope": [
+        {
+          "actions": [
+            "ACT-BASIC-SETUP",
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-SBX-07"
+        }
+      ],
+      "scope_note": "签认者范围快照：M-LIN 仅在其资格台账范围内签认",
+      "signed_at": "2026-11-20T11:20:00+08:00"
+    }
+  ],
+  "source": {
+    "archive": "legacy",
+    "assignment_id": "ASG-SBX-07",
+    "kind": "practice",
+    "practice_id": "PRAC-0711",
+    "recheck_id": "RC-0711-SETUP",
+    "slip_id": "SLIP-SBX07-JIA-1"
+  }
+}

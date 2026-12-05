@@ -1,0 +1,13 @@
+{
+  "action": "ACT-ADV-DISPATCH",
+  "aid_id": "AID-SBX-07",
+  "at": "2026-11-20T12:05:00+08:00",
+  "claim_id": "PENDING-JIA-ADV-DISPATCH-PRAC-0711",
+  "holder_id": "S-JIA",
+  "practice_id": "PRAC-0711",
+  "reason": "同作业复检仍待证，不能登记为动作达成",
+  "recheck": {
+    "recheck_id": "RC-0711-ADV",
+    "result": "PENDING_PROOF"
+  }
+}

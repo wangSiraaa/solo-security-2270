@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-07T10:30:00+08:00",
+  "course_id": "KC-2026-101",
+  "from_mentor_id": "M-CHEN",
+  "handover_id": "HANDOVER-101",
+  "note": "KC-101 常规段间轮换：陈砚委托到期，周衡新委托接后段",
+  "open_items": [
+    {
+      "action": "ACT-ADV-DISPATCH",
+      "status": "blocked-revoked",
+      "student": "S-JIA"
+    }
+  ],
+  "rule": "重叠窗口内动作按所属课段归因；段边界 HANDOVER 生效，不双担不留空",
+  "to_mentor_id": "M-ZHOU",
+  "transferred_segments": [
+    "SEG-2"
+  ]
+}

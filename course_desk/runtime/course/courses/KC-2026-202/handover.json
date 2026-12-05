@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-08T10:45:00+08:00",
+  "course_id": "KC-2026-202",
+  "from_mentor_id": "M-LIN",
+  "handover_id": "HANDOVER-202",
+  "note": "交接重叠以 HANDOVER 事件收口：首段（含重叠窗动作）归林岚，后段归周衡",
+  "open_items": [
+    {
+      "action": "ACT-ADV-DISPATCH",
+      "record": "HO-202-S-YI-DISPATCH-03",
+      "student": "S-YI",
+      "watch": "WV-202-1-01"
+    }
+  ],
+  "rule": "重叠窗口内动作按所属课段归因；段边界 HANDOVER 生效，不双担不留空",
+  "to_mentor_id": "M-ZHOU",
+  "transferred_segments": [
+    "SEG-2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "action_scope": [
+    "ACT-BASIC-SETUP"
+  ],
+  "aid_scope": [
+    "AID-SBX-N2",
+    "AID-METER-1"
+  ],
+  "course_id": "KC-2026-101",
+  "created_at": "2026-12-05T20:23:08.360279+00:00",
+  "delegation_id": "DELEG-101-CHEN-S1",
+  "kind": "planned-rotation",
+  "mentor_id": "M-CHEN",
+  "note": "首段当班导师陈砚；后段委托到期不自动续签",
+  "segments": [
+    "SEG-1"
+  ],
+  "status": "ACTIVE",
+  "valid_from": "2026-12-07T08:30:00+08:00",
+  "valid_to": "2026-12-07T10:30:00+08:00"
+}

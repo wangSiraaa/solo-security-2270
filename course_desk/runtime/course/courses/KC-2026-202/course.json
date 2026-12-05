@@ -1,0 +1,44 @@
+{
+  "completed_at": "2026-12-08T12:15:00+08:00",
+  "course_id": "KC-2026-202",
+  "created_at": "2026-12-05T20:23:08.363746+00:00",
+  "date": "2026-12-08",
+  "plan_actions": [
+    "ACT-BASIC-SETUP",
+    "ACT-ADV-DISPATCH"
+  ],
+  "segment_state": {
+    "SEG-1": "CLOSED",
+    "SEG-2": "OPEN"
+  },
+  "segments": [
+    {
+      "actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "end": "2026-12-08T10:30:00+08:00",
+      "label": "首段·看教段（唯一验证+换人工时段）",
+      "segment_id": "SEG-1",
+      "start": "2026-12-08T09:00:00+08:00",
+      "watch_hours": 1.0
+    },
+    {
+      "actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "end": "2026-12-08T12:15:00+08:00",
+      "label": "后段·实做段",
+      "segment_id": "SEG-2",
+      "start": "2026-12-08T10:45:00+08:00",
+      "watch_hours": 0.0
+    }
+  ],
+  "staged_aids": [
+    "AID-SBX-N2",
+    "AID-CARDS-3"
+  ],
+  "status": "COMPLETED",
+  "title": "沙盘实课·乙班（新版器材、临时退课与唯一看教段换人）"
+}

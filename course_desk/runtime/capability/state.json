@@ -1,0 +1,80 @@
+{
+  "pending": {
+    "PENDING-JIA-ADV-DISPATCH-PRAC-0711": {
+      "file": "pending/PENDING-JIA-ADV-DISPATCH-PRAC-0711.json"
+    }
+  },
+  "proofs": {
+    "PROOF-JI-BASIC-NEW": {
+      "chain_hash": "09226d88b8afafa09a939e837860b1a02d004d14baa55d12c0e1580ecd2aabfd",
+      "digest": "b2937781b1e490a87d64bc7acd55cf6f7f960fde0cae8ccce7f9d2094b6d8331",
+      "file": "proofs/PROOF-JI-BASIC-NEW.json",
+      "revoked": false
+    },
+    "PROOF-JI-NEW": {
+      "chain_hash": "20034075b75fa628517c62bc91d480f57884cecaa9edcb76d82c2fbd5347bc9f",
+      "digest": "321d47fa598fafcee9b1d03b06f6e4783cf2255306f8c9005f3d9abb4e5a41cd",
+      "file": "proofs/PROOF-JI-NEW.json",
+      "revoked": false
+    },
+    "PROOF-JIA-ADV-DISPATCH-PRAC-0712": {
+      "chain_hash": "f7b23ad0dfa46405008a8522e7dadfc0b949c31fc3f69aa69a9ff055304cba38",
+      "digest": "9bbbedfb51756ddc1f7e971ae4a337c41ec535cf3ba52851df654b51830e39a0",
+      "file": "proofs/PROOF-JIA-ADV-DISPATCH-PRAC-0712.json",
+      "reason": "题设分支：仅撤销甲这项进阶操作（PRAC-0712）的练习完成证据",
+      "revoked": true,
+      "revoked_at": "2026-12-06T18:00:00+08:00"
+    },
+    "PROOF-JIA-BASIC-SETUP-PRAC-0711": {
+      "chain_hash": "3ea04ac170a65cf65b00db96f772a5150016c2c1b1c03d5c07c8c91caa63d683",
+      "digest": "ca58ab4fc1b5ba3e0ce06aa7f9d85b15451579bfdb715c7ed19c7432488443bb",
+      "file": "proofs/PROOF-JIA-BASIC-SETUP-PRAC-0711.json",
+      "revoked": false
+    },
+    "PROOF-JIA-BASIC-SETUP-PRAC-0712": {
+      "chain_hash": "0feaead91ed9f37440e50e0276882a6dd484fab67bdba3ec8248e780b4e41934",
+      "digest": "d03476127bbb430f3dc0ff52cb09c4da38100a3170cbc4b740fc0f3cd5abf04f",
+      "file": "proofs/PROOF-JIA-BASIC-SETUP-PRAC-0712.json",
+      "revoked": false
+    },
+    "PROOF-WU-ADV-NEW": {
+      "chain_hash": "f7a1b6674601f1e382da5d40d8e0204b42a557c8a1aeea83e884a6febe909a37",
+      "digest": "7a4705a792af3e0791b40ef068c6db36949e78087dd77d9c65c9418a60048f80",
+      "file": "proofs/PROOF-WU-ADV-NEW.json",
+      "revoked": false
+    },
+    "PROOF-WU-NEW": {
+      "chain_hash": "ece1d427efbfe7de1e9438ea941dcd09534463aa7c196fdc447e7e6e5670faf4",
+      "digest": "b776d7ab0cef15b4bbfee92f52fff7ab4741b8938d717a9aaa83a0c109032d86",
+      "file": "proofs/PROOF-WU-NEW.json",
+      "revoked": false
+    },
+    "PROOF-YI-ADV-LATE": {
+      "chain_hash": "70b9681b53e26aa0c945b9922f1a5c857558ebc9afba05e04bf89f385d8842f0",
+      "digest": "b772ff68a1bfb6bf0c590af182ff1161b01fe85fdaae17b1d691d06b0720b323",
+      "file": "proofs/PROOF-YI-ADV-LATE.json",
+      "revoked": false
+    },
+    "PROOF-YI-BASIC": {
+      "chain_hash": "865375cd57c2cd725564a6b2348e63aa875a85843caaa38de8ca618d88ace442",
+      "digest": "7fd382578d1b733ba9403f3560e9062dc893976ca776051f6e6b76002fba3a72",
+      "file": "proofs/PROOF-YI-BASIC.json",
+      "revoked": false
+    }
+  },
+  "qualifications": {
+    "QUAL-JIA-BASIC-N2": {
+      "file": "qualifications/QUAL-JIA-BASIC-N2.json"
+    }
+  },
+  "registrations": {
+    "REG-SBX07": {
+      "file": "registrations/REG-SBX07.json"
+    }
+  },
+  "transfers": {
+    "XFER-JIA-BASIC-N2": {
+      "file": "transfers/XFER-JIA-BASIC-N2.json"
+    }
+  }
+}

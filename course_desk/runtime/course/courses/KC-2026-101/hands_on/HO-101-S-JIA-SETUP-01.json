@@ -1,0 +1,38 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-METER-1"
+  ],
+  "basis_proof_ids": [
+    "PROOF-JIA-BASIC-SETUP-PRAC-0712"
+  ],
+  "course_id": "KC-2026-101",
+  "digest": "ca0943d8371bc7f1ec8199fd3288b06b9b5a4f7a58b2ba49f517fdae541a9710",
+  "eligibility_basis": [
+    {
+      "kind": "transfer_renewal",
+      "qualification_id": "QUAL-JIA-BASIC-N2",
+      "source": "old-trial proof + 逐动作转用确认 + 新版续签",
+      "transfer_id": "XFER-JIA-BASIC-N2"
+    }
+  ],
+  "late_proof_handled": false,
+  "note": "甲凭转用资格在新版沙盘上真实完成布设校准，课程入口具名登记",
+  "performed_at": "2026-12-07T09:20:00+08:00",
+  "record_id": "HO-101-S-JIA-SETUP-01",
+  "record_type": "NAMED_HANDS_ON",
+  "registered_at": "2026-12-05T20:23:08.401093+00:00",
+  "responsible_delegation_id": "DELEG-101-CHEN-S1",
+  "responsible_mentor_id": "M-CHEN",
+  "sandbox_aid": "AID-SBX-N2",
+  "segment_id": "SEG-1",
+  "source_practice_ids": [
+    "PRAC-0712"
+  ],
+  "status": "REGISTERED",
+  "student_id": "S-JIA",
+  "student_name": "甲",
+  "verifying_mentor_id": null,
+  "watch_verification_id": null
+}

@@ -1,0 +1,23 @@
+{
+  "action_scope": [
+    "ACT-BASIC-SETUP",
+    "ACT-ADV-DISPATCH"
+  ],
+  "aid_scope": [
+    "AID-SBX-N2",
+    "AID-CARDS-3",
+    "AID-METER-1"
+  ],
+  "course_id": "KC-2026-101",
+  "created_at": "2026-12-05T20:23:08.361832+00:00",
+  "delegation_id": "DELEG-101-ZHOU-S2",
+  "kind": "planned-rotation",
+  "mentor_id": "M-ZHOU",
+  "note": "后段轮换周衡（首段之后可接不同导师）",
+  "segments": [
+    "SEG-2"
+  ],
+  "status": "ACTIVE",
+  "valid_from": "2026-12-07T10:45:00+08:00",
+  "valid_to": "2026-12-07T12:15:00+08:00"
+}

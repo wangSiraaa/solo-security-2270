@@ -1,0 +1,58 @@
+{
+  "aids": {
+    "AID-CARDS-3": {
+      "actions": [
+        "ACT-ADV-DISPATCH"
+      ],
+      "aid_id": "AID-CARDS-3",
+      "kind": "cards",
+      "name": "进阶推演卡组 C3",
+      "stage_ready": true,
+      "version": "universal"
+    },
+    "AID-METER-1": {
+      "actions": [
+        "ACT-BASIC-SETUP"
+      ],
+      "aid_id": "AID-METER-1",
+      "kind": "meter",
+      "name": "校准仪 M1",
+      "stage_ready": true,
+      "version": "universal"
+    },
+    "AID-SBX-07": {
+      "actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "aid_id": "AID-SBX-07",
+      "kind": "sandbox",
+      "name": "沙盘 S7（旧式试用版，两次练习领用的同一件）",
+      "stage_ready": true,
+      "version": "old-trial"
+    },
+    "AID-SBX-BROKEN": {
+      "actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "aid_id": "AID-SBX-BROKEN",
+      "kind": "sandbox",
+      "name": "沙盘 N3（送检中，不可上台）",
+      "stage_ready": false,
+      "version": "new"
+    },
+    "AID-SBX-N2": {
+      "actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "aid_id": "AID-SBX-N2",
+      "kind": "sandbox",
+      "name": "沙盘 N2（新版）",
+      "stage_ready": true,
+      "version": "new"
+    }
+  },
+  "updated_at": "2026-12-05T20:23:08.355438+00:00"
+}

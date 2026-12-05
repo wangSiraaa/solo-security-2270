@@ -1,0 +1,37 @@
+{
+  "course_id": "KC-2026-202",
+  "segments": {
+    "SEG-1": {
+      "allocated_hours": 1.0,
+      "consumed_hours": 1.0,
+      "usages": [
+        {
+          "assignment_id": "WATCH-202-ZHOU",
+          "at": "2026-12-08T08:20:00+08:00",
+          "hours": 1.0,
+          "mentor_id": "M-ZHOU",
+          "purpose": "唯一看教段：复验乙迟到的进阶局部证明 + 完成换人交接",
+          "segment_id": "SEG-1",
+          "status": "ASSIGNED"
+        },
+        {
+          "action": "ACT-ADV-DISPATCH",
+          "at": "2026-12-08T10:33:00+08:00",
+          "course_id": "KC-2026-202",
+          "hours": 1.0,
+          "mentor_id": "M-ZHOU",
+          "note": "交接重叠：换人导师在唯一看教段亲眼复验乙的迟到进阶动作并完成交接对接",
+          "segment_id": "SEG-1",
+          "status": "VERIFIED",
+          "student_id": "S-YI",
+          "wv_id": "WV-202-1-01"
+        }
+      ]
+    },
+    "SEG-2": {
+      "allocated_hours": 0.0,
+      "consumed_hours": 0.0,
+      "usages": []
+    }
+  }
+}

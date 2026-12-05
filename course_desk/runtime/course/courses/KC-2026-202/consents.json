@@ -1,0 +1,27 @@
+{
+  "consents": {
+    "S-GENG": {
+      "consent_id": "CONSENT-202-GENG",
+      "granted_actions": [],
+      "guardian": "庚家长",
+      "note": "家长仅同意旁听"
+    },
+    "S-JI": {
+      "consent_id": "CONSENT-202-JI",
+      "granted_actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "guardian": "己家长"
+    },
+    "S-YI": {
+      "consent_id": "CONSENT-202-YI",
+      "granted_actions": [
+        "ACT-BASIC-SETUP",
+        "ACT-ADV-DISPATCH"
+      ],
+      "guardian": "乙家长"
+    }
+  },
+  "course_id": "KC-2026-202"
+}

@@ -1,0 +1,15 @@
+{
+  "course_id": "KC-2026-101",
+  "segments": {
+    "SEG-1": {
+      "allocated_hours": 0.0,
+      "consumed_hours": 0.0,
+      "usages": []
+    },
+    "SEG-2": {
+      "allocated_hours": 0.0,
+      "consumed_hours": 0.0,
+      "usages": []
+    }
+  }
+}

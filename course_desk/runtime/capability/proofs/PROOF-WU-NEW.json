@@ -1,0 +1,64 @@
+{
+  "actions": [
+    {
+      "action": "ACT-BASIC-SETUP",
+      "recheck": {
+        "recheck_id": "RC-WU-BASIC-OK",
+        "result": "PASSED",
+        "ts": "2026-11-25T10:20:00+08:00"
+      },
+      "sandbox_aid": "AID-SBX-N2",
+      "status": "DONE"
+    }
+  ],
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-METER-1",
+    "AID-CARDS-3"
+  ],
+  "coverage_note": "戊新版练习基础动作证明（进阶另出 PROOF-WU-ADV-NEW）",
+  "created_at": "2026-12-05T20:23:08.338938+00:00",
+  "holder_id": "S-WU",
+  "ingested_at": "2026-11-25T18:00:00+08:00",
+  "proof_digest": "b776d7ab0cef15b4bbfee92f52fff7ab4741b8938d717a9aaa83a0c109032d86",
+  "proof_id": "PROOF-WU-NEW",
+  "proof_type": "NAMED_OPERATION",
+  "registered_at": "2026-11-25T18:00:00+08:00",
+  "signoffs": [
+    {
+      "mentor_id": "M-ZHOU",
+      "role": "practice_action_signer",
+      "scope": [
+        {
+          "actions": [
+            "ACT-BASIC-SETUP",
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-SBX-N2"
+        },
+        {
+          "actions": [
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-CARDS-3"
+        },
+        {
+          "actions": [
+            "ACT-BASIC-SETUP"
+          ],
+          "aid_id": "AID-METER-1"
+        }
+      ],
+      "scope_note": "签认者范围以签认时资格台账快照为准",
+      "signed_at": "2026-11-25T10:20:00+08:00"
+    }
+  ],
+  "source": {
+    "archive": "practice-ledger",
+    "assignment_id": "ASG-NEW-02",
+    "kind": "practice",
+    "practice_id": "PRAC-WU-NEW-1",
+    "recheck_id": "RC-WU-BASIC-OK",
+    "slip_id": "SLIP-PRAC-WU-NEW-1"
+  }
+}

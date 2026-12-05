@@ -1,0 +1,13 @@
+{
+  "action": "ACT-ADV-DISPATCH",
+  "aid_id": "AID-SBX-07",
+  "assignment_id": "ASG-SBX-07",
+  "holder_id": "S-JIA",
+  "note": "进阶调度复检已发起，签认回条未回——仍待证",
+  "practice_id": "PRAC-0711",
+  "recheck_id": "RC-0711-ADV",
+  "result": "PENDING_PROOF",
+  "seq": 2,
+  "signed_by": null,
+  "ts": "2026-11-20T12:05:00+08:00"
+}

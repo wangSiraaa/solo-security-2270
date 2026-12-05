@@ -1,0 +1,63 @@
+{
+  "actions": [
+    {
+      "action": "ACT-ADV-DISPATCH",
+      "recheck": {
+        "recheck_id": "RC-JI-ADV-OK",
+        "result": "PASSED",
+        "ts": "2026-11-26T11:00:00+08:00"
+      },
+      "sandbox_aid": "AID-SBX-N2",
+      "status": "DONE"
+    }
+  ],
+  "aids_used": [
+    "AID-SBX-N2",
+    "AID-CARDS-3"
+  ],
+  "coverage_note": "",
+  "created_at": "2026-12-05T20:23:08.344023+00:00",
+  "holder_id": "S-JI",
+  "ingested_at": "2026-11-26T17:00:00+08:00",
+  "proof_digest": "321d47fa598fafcee9b1d03b06f6e4783cf2255306f8c9005f3d9abb4e5a41cd",
+  "proof_id": "PROOF-JI-NEW",
+  "proof_type": "NAMED_OPERATION",
+  "registered_at": "2026-11-26T17:00:00+08:00",
+  "signoffs": [
+    {
+      "mentor_id": "M-LIN",
+      "role": "practice_action_signer",
+      "scope": [
+        {
+          "actions": [
+            "ACT-BASIC-SETUP",
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-SBX-N2"
+        },
+        {
+          "actions": [
+            "ACT-ADV-DISPATCH"
+          ],
+          "aid_id": "AID-CARDS-3"
+        },
+        {
+          "actions": [
+            "ACT-BASIC-SETUP"
+          ],
+          "aid_id": "AID-METER-1"
+        }
+      ],
+      "scope_note": "签认者范围以签认时资格台账快照为准",
+      "signed_at": "2026-11-26T11:00:00+08:00"
+    }
+  ],
+  "source": {
+    "archive": "practice-ledger",
+    "assignment_id": "ASG-NEW-02",
+    "kind": "practice",
+    "practice_id": "PRAC-JI-NEW-1",
+    "recheck_id": "RC-JI-ADV-OK",
+    "slip_id": "SLIP-PRAC-JI-NEW-1"
+  }
+}

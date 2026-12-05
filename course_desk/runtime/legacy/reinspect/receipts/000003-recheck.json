@@ -1,0 +1,13 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "aid_id": "AID-SBX-07",
+  "assignment_id": "ASG-SBX-07",
+  "holder_id": "S-JIA",
+  "note": "第二次练习基础复检成功",
+  "practice_id": "PRAC-0712",
+  "recheck_id": "RC-0712-SETUP",
+  "result": "PASSED",
+  "seq": 3,
+  "signed_by": "M-LIN",
+  "ts": "2026-11-21T10:40:00+08:00"
+}

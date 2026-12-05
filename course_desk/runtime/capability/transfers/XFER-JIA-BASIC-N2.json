@@ -1,0 +1,14 @@
+{
+  "action": "ACT-BASIC-SETUP",
+  "cert_id": "CERT-OLD-TRIAL-JIA",
+  "confirmed_at": "2026-12-01T10:00:00+08:00",
+  "confirmed_by": "CAP-BOARD",
+  "from_aid": "AID-SBX-07",
+  "holder_id": "S-JIA",
+  "kind": "OLD_TO_NEW_TRANSFER",
+  "mapping_note": "旧式试用合格证的‘沙盘布设与校准’与新版沙盘动作等价，逐动作确认转用",
+  "status": "CONFIRMED",
+  "to_aid": "AID-SBX-N2",
+  "transfer_id": "XFER-JIA-BASIC-N2",
+  "valid_until": "2027-06-01T00:00:00+08:00"
+}
